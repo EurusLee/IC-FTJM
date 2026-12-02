@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icftjm-e1-reproducibility"
+version = "1.0.0"
+description = "Minimal reproducibility package for IC-FTJM simulation E1 (n=300, P=500)"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+authors = [
+  {name = "Yarou Li"},
+  {name = "Xuejing Zhao", email = "zhaoxj@lzu.edu.cn"},
+]
+license = {file = "LICENSE"}
+dependencies = [
+  "numpy==2.2.6",
+  "scipy==1.16.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

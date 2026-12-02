@@ -1,0 +1,11 @@
+{
+  "description": "E1 parameter recovery, n=300, P=500, K=3, I-J, 50 replicates",
+  "rho": 0.001,
+  "max_iter": 1000,
+  "init_iterations": 30,
+  "order": 7,
+  "eval_order": 11,
+  "jobs": [
+    {"scenario": "E1_N300", "start": 0, "count": 50, "arms": ["I-J"]}
+  ]
+}

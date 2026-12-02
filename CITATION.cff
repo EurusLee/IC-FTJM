@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software and the associated manuscript when using this code.
+title: >-
+  IC-FTJM: Minimal Reproducibility Package for Simulation E1 (n=300)
+type: software
+version: 1.0.0
+authors:
+  - family-names: Li
+    given-names: Yarou
+    affiliation: Lanzhou University
+  - family-names: Zhao
+    given-names: Xuejing
+    email: zhaoxj@lzu.edu.cn
+    affiliation: Lanzhou University
+license: MIT
+preferred-citation:
+  type: article
+  title: >-
+    Low-Rank Functional Joint Modeling for High-Dimensional Longitudinal Data
+    and Interval-Censored Event Times
+  authors:
+    - family-names: Li
+      given-names: Yarou
+    - family-names: Zhao
+      given-names: Xuejing
